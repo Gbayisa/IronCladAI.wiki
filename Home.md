@@ -1,1 +1,1 @@
-Welcome to the IronCladAI wiki!
+Welcome to the IronCladAI wiki Documentation!
